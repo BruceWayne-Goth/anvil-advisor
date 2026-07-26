@@ -1,0 +1,26 @@
+{
+  "llama-3-8b": {
+    "name": "Llama 3 8B",
+    "paramsBillion": 8.0,
+    "layers": 32,
+    "hiddenSize": 4096
+  },
+  "qwen-2.5-7b": {
+    "name": "Qwen 2.5 7B",
+    "paramsBillion": 7.6,
+    "layers": 28,
+    "hiddenSize": 3584
+  },
+  "qwen-2.5-14b": {
+    "name": "Qwen 2.5 14B",
+    "paramsBillion": 14.7,
+    "layers": 48,
+    "hiddenSize": 5120
+  },
+  "mistral-7b": {
+    "name": "Mistral 7B",
+    "paramsBillion": 7.2,
+    "layers": 32,
+    "hiddenSize": 4096
+  }
+}

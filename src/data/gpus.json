@@ -1,0 +1,6 @@
+{
+  "RTX 3060 Desktop": { "vramGB": 12, "memoryBandwidthGBs": 360 },
+  "RTX 4060 Laptop": { "vramGB": 8, "memoryBandwidthGBs": 272 },
+  "RTX 4070 Desktop": { "vramGB": 12, "memoryBandwidthGBs": 504 },
+  "Apple M3 Pro (18GB)": { "vramGB": 18, "memoryBandwidthGBs": 150 }
+}
